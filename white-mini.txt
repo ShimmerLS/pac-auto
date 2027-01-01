@@ -1,6 +1,6 @@
 [AutoProxy 0.2.9]
 ; Require: https://github.com/zero-peak/ZeroOmega
-; Update @ Thu Dec 31 05:58:58 2026
+; Update @ Fri Jan  1 06:29:21 2027
 
 ! cn域名都不走代理
 ||cn
